@@ -1,13 +1,14 @@
 # Кабинет покупателя (прототип)
 
-Демо: <ССЫЛКА НА GITHUB PAGES>
+Демо: https://gggamzat.github.io/buyer-cabinet/
 
 ## Стек
 HTML, CSS и JavaScript (ES-модули) без фреймворков и сборки. Это одна страница с данными из статического JSON: фреймворк и зависимости здесь не окупаются. Хостинг — GitHub Pages.
 
 ## Локальный запуск
-    python3 -m http.server 8000
-Открыть http://localhost:8000 (через file:// не заработает: fetch и модули требуют HTTP).
+    python3 -m http.server 8000      # macOS, Linux
+    python -m http.server 8000           # Windows
+Открыть http://localhost:8000
 
 ## Публикация
 1. Создать репозиторий на GitHub и отправить код в ветку `main`.
